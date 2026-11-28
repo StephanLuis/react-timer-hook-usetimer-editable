@@ -5,6 +5,8 @@ and [`react-timer-hook`](https://github.com/amrlabib/react-timer-hook). It displ
 time in the duration input while `useTimer` counts down. Applications provide their own controls
 and styling.
 
+[Try the live demo](https://stephanluis.github.io/react-timer-hook-usetimer-editable/)
+
 ## Installation
 
 ```sh
@@ -87,3 +89,4 @@ This project is not affiliated with or endorsed by react-timer-hook.
 Run `npm install`, then `npm run demo`, and open the URL printed by Vite. Run `npm test` for
 the integration and TypeScript checks. The demo reproduces the styled timer input with a
 demo-owned Start/Pause button.
+The GitHub Pages workflow builds and deploys the demo when changes are pushed to `main`.

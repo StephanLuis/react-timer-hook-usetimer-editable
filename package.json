@@ -29,6 +29,18 @@
     "build": "vite build --base=./",
     "demo": "vite --host 127.0.0.1"
   },
+  "keywords": [
+    "react",
+    "react-component",
+    "react-timer-hook",
+    "usetimer",
+    "countdown",
+    "timer",
+    "editable",
+    "duration-input",
+    "input-duration",
+    "typescript"
+  ],
   "license": "MIT",
   "publishConfig": { "access": "public" }
 }
