@@ -7,6 +7,8 @@ and styling.
 
 [Try the live demo](https://stephanluis.github.io/react-timer-hook-usetimer-editable/)
 
+![Editable timer demo](https://raw.githubusercontent.com/StephanLuis/react-timer-hook-usetimer-editable/main/Kooha-2026-11-28-15-53-46.gif)
+
 ## Installation
 
 ```sh
