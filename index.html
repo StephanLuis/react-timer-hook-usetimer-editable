@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Editable react-timer-hook timer</title>
+    <style>
+        body { margin: 24px; color: #41474b; font-family: Arial, sans-serif; }
+        h1 { font-size: 24px; }
+        h2 { margin: 32px 0 12px; font-size: 18px; }
+        p { line-height: 1.5; }
+        .scroll { max-width: 100%; overflow-x: auto; padding: 4px; }
+        .display { width: max-content; }
+        .labels { display: grid; grid-template-columns: 80px 80px 80px 120px; gap: 16px; margin-bottom: 5px; font: 12px Arial, sans-serif; text-align: center; text-transform: uppercase; }
+        input-duration { --input-duration-gap: 0px; --input-duration-padding: 0px; --input-duration-border-color: transparent; --input-duration-focus-color: transparent; --input-duration-focus-outline: none; --input-duration-divider-color: #41474b; --input-duration-divider-opacity: 1; font: 30px/1.25 "Courier New", monospace; }
+        input-duration::part(control) { border: 0; max-width: none; }
+        input-duration::part(icon) { display: none; }
+        input-duration::part(field) { box-sizing: border-box; width: 91px; min-width: 0; height: 54px; margin-right: -11px; padding: 8px 0 8px 11px; border: 0; border-radius: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='54'%3E%3Crect width='38' height='54' rx='5' fill='%2341474b'/%3E%3Crect x='40' width='38' height='54' rx='5' fill='%2341474b'/%3E%3C/svg%3E") no-repeat; color: white; font: 30px/1.25 "Courier New", monospace; letter-spacing: 22px; text-align: left; }
+        input-duration::part(field-milliseconds) { width: 131px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='54'%3E%3Crect width='38' height='54' rx='5' fill='%2341474b'/%3E%3Crect x='40' width='38' height='54' rx='5' fill='%2341474b'/%3E%3Crect x='80' width='38' height='54' rx='5' fill='%2341474b'/%3E%3C/svg%3E"); }
+        input-duration::part(field):focus { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='54'%3E%3Crect width='38' height='54' rx='5' fill='%232563a6'/%3E%3Crect x='40' width='38' height='54' rx='5' fill='%232563a6'/%3E%3C/svg%3E"); }
+        input-duration::part(field-milliseconds):focus { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='54'%3E%3Crect width='38' height='54' rx='5' fill='%232563a6'/%3E%3Crect x='40' width='38' height='54' rx='5' fill='%232563a6'/%3E%3Crect x='80' width='38' height='54' rx='5' fill='%232563a6'/%3E%3C/svg%3E"); }
+        input-duration::part(field)::selection { background: transparent; color: white; }
+        input-duration::part(field):disabled { color: white; opacity: 1; }
+        input-duration::part(divider) { box-sizing: border-box; width: 16px; margin: 0; color: #41474b; font: bold 30px/1.25 Arial, sans-serif; text-align: center; }
+        button { margin: 20px 8px 0 0; padding: 6px 14px; cursor: pointer; }
+        pre { overflow-x: auto; padding: 16px; background: #f0f4f8; }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Editable react-timer-hook timer</h1>
+        <p>Enter a duration and press Start. Tab from milliseconds moves to Start. Press Pause to edit the remaining time.</p>
+        <div id="app"></div>
+        <h2>Demo code</h2>
+        <p>The demo provides the button; the reusable component manages the editable countdown.</p>
+        <pre><code id="demo-source"></code></pre>
+    </main>
+    <script type="module" src="/demo.js"></script>
+</body>
+</html>
